@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+apps/*/node_modules/
+
+# Build outputs
+dist/
+apps/*/dist/
+
+# Secrets & local archives
+.env
+.env.*
+backup.tar.gz
+
+# Logs & OS files
+*.log
+.DS_Store
