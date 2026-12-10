@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const distDir = path.resolve(__dirname, '../../dist/apps/web');
-const port = Number(process.env.PORT) || 3000;
+const port = 3000;
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
