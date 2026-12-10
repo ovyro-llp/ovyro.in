@@ -16,7 +16,7 @@ const Footer = () => {
               <img src="/logo.jpg" alt="Ovyro" className="h-10 w-auto" />
             </Link>
             <p className="text-base text-muted-foreground leading-relaxed max-w-sm mb-4">
-              We craft digital experiences that drive real business results. Strategy, design, and development for forward-thinking brands.
+              Pre-sold client acquisition engineered for high-ticket B2B offers, SaaS, and e-commerce brands. Powered by The Ovyro Method™.
             </p>
             <div className="space-y-1 text-sm text-muted-foreground">
               <p>Email: <a href="mailto:ovyrollp@gmail.com" className="text-foreground hover:underline">ovyrollp@gmail.com</a></p>

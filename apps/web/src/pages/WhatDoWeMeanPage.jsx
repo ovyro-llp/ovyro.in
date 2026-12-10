@@ -6,8 +6,8 @@ import Footer from '@/components/Footer.jsx';
 const WhatDoWeMeanPage = () => {
   return <>
       <Helmet>
-        <title>What Do We Mean - Ovyro</title>
-        <meta name="description" content="What do we mean by results? See the numbers behind our claim." />
+        <title>What Do We Mean - The Ovyro Method™</title>
+        <meta name="description" content="How The Ovyro Method™ uses the Google 7-11-4 Rule and YouTube Binge Engine™ to drive pre-sold B2B, SaaS, and high-ticket sales calls." />
       </Helmet>
 
       <div className="min-h-screen bg-background text-foreground selection:bg-primary selection:text-primary-foreground">
@@ -84,7 +84,7 @@ const WhatDoWeMeanPage = () => {
             duration: 0.6,
             ease: 'easeOut'
           }} className="mt-12 text-3xl md:text-4xl font-bold tracking-tight">
-              We manufacture trust <span className="text-muted-foreground italic font-medium">even before they decide to sit on a sales call</span>
+              We manufacture trust <span className="text-muted-foreground italic font-medium">via The Ovyro Method™ before they ever book a call</span>
             </motion.p>
 
             <motion.p initial={{
@@ -130,7 +130,7 @@ const WhatDoWeMeanPage = () => {
             duration: 0.6,
             ease: 'easeOut'
           }} className="mt-8 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              Small experiences given to your prospects that develop trust with them. These small experiences result in small wins for them, and they see the value you provide, making it easier for them to trust you more.
+              Small experiences given to your B2B, SaaS, and high-ticket prospects that satisfy the Google 7-11-4 Rule. These deep breakdowns prove your execution before the 20-minute order call—eliminating cold pitching and driving 40–60%+ close rates.
             </motion.p>
 
             <motion.p initial={{

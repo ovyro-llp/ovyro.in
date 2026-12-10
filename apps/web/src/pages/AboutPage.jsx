@@ -48,8 +48,8 @@ const AboutPage = () => {
   return (
     <>
       <Helmet>
-        <title>About us - Meridian Marketing</title>
-        <meta name="description" content="We're a digital marketing agency obsessed with ROI. Meet our team of strategists and specialists who scale ambitious businesses." />
+        <title>About us - Ovyro</title>
+        <meta name="description" content="Ovyro builds pre-sold client acquisition infrastructure for high-ticket B2B offers, SaaS, and e-commerce brands via The Ovyro Method™." />
       </Helmet>
 
       <div className="min-h-screen bg-background text-foreground">
@@ -71,7 +71,7 @@ const AboutPage = () => {
             <div className="grid grid-cols-1 md:grid-cols-12 gap-12 mt-20 border-t border-border pt-12">
               <div className="md:col-span-8 md:col-start-5">
                 <p className="text-xl md:text-3xl text-muted-foreground leading-relaxed font-light">
-                  Meridian was founded with a single purpose: to help businesses grow through data-driven marketing. We reject vanity metrics and focus exclusively on campaigns that drive qualified traffic, convert leads, and generate measurable revenue.
+                  Ovyro was founded with a single purpose: to replace broken 1-hour cold funnels with pre-sold client acquisition. We embed with high-ticket B2B, SaaS, and e-commerce teams to install The Ovyro Method™—driving qualified pipeline and 40–60%+ close rates.
                 </p>
               </div>
             </div>
@@ -89,7 +89,7 @@ const AboutPage = () => {
           >
             <img
               src="https://images.unsplash.com/photo-1567080185975-88eedc2b273a"
-              alt="Meridian marketing team collaborating in modern office workspace"
+              alt="Ovyro strategy team collaborating on client acquisition systems"
               className="w-full h-[400px] md:h-[600px] object-cover grayscale-[30%]"
             />
           </motion.div>

@@ -5,13 +5,12 @@ import inlineEditPlugin from './plugins/visual-editor/vite-plugin-react-inline-e
 import editModeDevPlugin from './plugins/visual-editor/vite-plugin-edit-mode.js';
 import iframeRouteRestorationPlugin from './plugins/vite-plugin-iframe-route-restoration.js';
 import sitePagesPlugin from './plugins/vite-plugin-site-pages.js';
-import pocketbaseAuthPlugin from './plugins/vite-plugin-pocketbase-auth.js';
 import sessionJournalPlugin from './plugins/session-journal/vite-plugin-session-journal.js';
 
 import { existsSync, readFileSync } from 'node:fs';
 
 const pkg = JSON.parse(readFileSync('./package.json', 'utf-8'));
-const allDeps = Object.keys(pkg.dependencies || {});
+const allDeps = Object.keys(pkg.dependencies || {}).filter((dep) => dep !== 'vite');
 
 const isDev = process.env.NODE_ENV !== 'production';
 
@@ -398,7 +397,7 @@ export default defineConfig({
 	},
 	customLogger: logger,
 	plugins: [
-		...(isDev ? [inlineEditPlugin(), editModeDevPlugin(), iframeRouteRestorationPlugin(), sitePagesPlugin(), pocketbaseAuthPlugin(), sessionJournalPlugin()] : []),
+		...(isDev ? [inlineEditPlugin(), editModeDevPlugin(), iframeRouteRestorationPlugin(), sitePagesPlugin(), sessionJournalPlugin()] : []),
 		react(),
 		addTransformIndexHtml,
 		domainCheckoutDevPlugin,
@@ -420,6 +419,9 @@ export default defineConfig({
 				path.join(path.resolve(__dirname, '../..'), 'node_modules'),
 			],
 		},
+	},
+	preview: {
+		allowedHosts: true,
 	},
 	resolve: {
 		extensions: ['.jsx', '.js', '.json'],

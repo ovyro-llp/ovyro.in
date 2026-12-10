@@ -9,7 +9,7 @@ import { Link } from 'react-router-dom';
 
 const HomePage = () => {
   const [rotatingText, setRotatingText] = useState(0);
-  const audiences = ['E-commerce Brands.', 'SaaS Companies.', 'Local Businesses.', 'B2B Enterprises.', 'Startups.'];
+  const audiences = ['High-Ticket B2B.', 'B2B SaaS.', 'E-commerce Brands.', 'Advisory Firms.', 'Agencies.'];
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -20,68 +20,68 @@ const HomePage = () => {
 
   const services = [
     {
-      title: 'Search Engine Optimization',
-      description: 'Increase organic visibility, outrank competitors, and drive highly qualified traffic to your website.',
+      title: 'YouTube Binge Engine™',
+      description: 'Turn cold prospects into 7-hour believers using screen-share system breakdowns and zero-cost algorithmic retargeting.',
       link: '/services'
     },
     {
-      title: 'Pay-Per-Click Advertising',
-      description: 'Maximize your ROI with hyper-targeted paid advertising campaigns across Google, Bing, and beyond.',
+      title: 'Revenue-Gated Funnels',
+      description: 'Minimalist landing pages, tracked VSLs, and multi-step revenue qualifiers that filter out low-intent leads before they book.',
       link: '/services'
     },
     {
-      title: 'Social Media Marketing',
-      description: 'Build engaged communities, amplify brand awareness, and drive conversions through strategic social content.',
+      title: '20-Min Order Calls & Client Conveyor™',
+      description: 'Transfer-of-Trust pre-call videos, omnichannel reminders, and automated Slack onboarding so prospects arrive ready to buy.',
       link: '/services'
     }
   ];
 
   const results = [
-    { metric: '342%', label: 'Average ROI increase' },
-    { metric: '2.8M', label: 'Impressions generated' },
-    { metric: '87%', label: 'Client retention' },
-    { metric: '500+', label: 'Campaigns launched' }
+    { metric: '40–60%', label: 'Close rate on order calls' },
+    { metric: '7,100+', label: 'Pre-sold sales calls created' },
+    { metric: '$2.8M+', label: 'Verified ad spend tested' },
+    { metric: '<15%', label: 'No-show rate (>85% show-up)' }
   ];
 
   const process = [
     {
       step: '01',
-      title: 'Strategy',
-      description: 'We audit your current performance, analyze competitors, and build a data-backed marketing roadmap.'
+      title: 'Offer Architecture',
+      description: 'We structure your high-ticket offer ($2.5K–$25K+ / ₹50K–₹10L+), pricing ladder, and core thesis for B2B, SaaS, or e-commerce buyers.'
     },
     {
       step: '02',
-      title: 'Setup',
-      description: 'We implement tracking, build target audiences, and create compelling ad creatives and copy.'
+      title: 'Funnel & Hard-Gate',
+      description: 'We deploy your minimalist landing page, tracked VSL, multi-step revenue qualifier, and server-side CAPI & GA4 tracking.'
     },
     {
       step: '03',
-      title: 'Optimization',
-      description: 'We continuously test, measure, and refine campaigns to drive down acquisition costs and boost conversions.'
+      title: 'YouTube Binge Engine™',
+      description: 'We map 10 high-intent topic roadmaps, screen-share scripts, and Transfer-of-Trust videos—requiring under 2 hours/week of filming.'
     },
     {
       step: '04',
-      title: 'Reporting',
-      description: 'We provide transparent, real-time dashboards so you always know exactly how your investment is performing.'
+      title: 'Client Conveyor™',
+      description: 'We install your Slack onboarding, automated kickoff SOPs, KPI dashboards, and 20-minute order-confirmation call workflow.'
     }
   ];
 
   const localBusinesses = [
-    'The Daily Brew Coffee', 
-    'Riverside Bakery', 
-    'Urban Tech Solutions', 
-    'Green Leaf Landscaping', 
-    'Coastal Fitness Studio', 
-    'Artisan Woodworks', 
-    'Bloom & Petals Florist', 
-    'Swift Delivery Co'
+    'High-Ticket B2B', 
+    'B2B SaaS & Tech', 
+    'Hybrid E-commerce', 
+    'Advisory & Consulting', 
+    'Performance Agencies', 
+    'Enterprise Services', 
+    'High-Ticket Education', 
+    'Clinical & Specialty'
   ];
 
   return (
     <>
       <Helmet>
-        <title>Ovyro - Digital Marketing Agency That Drives Real Results</title>
-        <meta name="description" content="We partner with ambitious companies to deploy data-driven marketing strategies that increase visibility, reduce acquisition costs, and maximize ROI." />
+        <title>Ovyro - Pre-Sold Client Acquisition for High-Ticket B2B, SaaS & E-commerce</title>
+        <meta name="description" content="We install The Ovyro Method™—a full-stack acquisition system built on the Google 7-11-4 Rule and an owned YouTube trust engine for high-ticket B2B, SaaS, and e-commerce." />
       </Helmet>
 
       <div className="min-h-screen bg-background text-foreground selection:bg-primary selection:text-primary-foreground">
@@ -97,8 +97,8 @@ const HomePage = () => {
               className="max-w-6xl"
             >
               <h1 className="text-6xl md:text-8xl lg:text-[7rem] font-bold tracking-tighter leading-[0.9] mb-12">
-                Digital Marketing<br />
-                Agency for<br />
+                Pre-Sold Client<br />
+                Acquisition for<br />
                 <span className="inline-block relative min-w-[350px]">
                   <motion.span
                     key={rotatingText}
@@ -116,7 +116,7 @@ const HomePage = () => {
               
               <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mt-20 border-t border-border pt-12">
                 <p className="text-xl md:text-2xl text-muted-foreground leading-relaxed">
-                  We deploy data-driven online marketing strategies that increase visibility, reduce acquisition costs, and maximize your return on investment.
+                  We install The Ovyro Method™—replacing cold pitches with the Google 7-11-4 Rule and an owned YouTube trust engine so prospects arrive on 20-minute calls pre-sold and ready to buy.
                 </p>
                 <div className="flex flex-col items-start md:items-end justify-center">
                   <Button
@@ -190,10 +190,10 @@ const HomePage = () => {
               className="lg:col-span-4"
             >
               <h2 className="text-4xl md:text-5xl font-bold tracking-tighter mb-6 sticky top-32">
-                What we do
+                The Ovyro Method™
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Comprehensive marketing services designed to work together or stand alone. We focus strictly on channels that deliver ROI.
+                Done-for-you client acquisition infrastructure built for high-ticket B2B offers, SaaS, and e-commerce brands—installed in 14–30 days.
               </p>
             </motion.div>
 
@@ -240,7 +240,7 @@ const HomePage = () => {
               <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mx-auto opacity-30"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"></path><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"></path></svg>
             </div>
             <blockquote className="text-3xl md:text-5xl font-medium tracking-tight leading-tight mb-12">
-              "Ovyro completely overhauled our digital acquisition channels. Within six months, our cost-per-lead dropped by 42% while our total lead volume tripled."
+              "The Ovyro Method™ completely replaced our cold outreach and 60-minute pitch calls. Prospects now watch our breakdowns, arrive pre-sold, and close at over 50%."
             </blockquote>
             <div>
               <div className="font-bold uppercase tracking-widest mb-1">Marcus Johnson</div>
@@ -259,9 +259,9 @@ const HomePage = () => {
               transition={{ duration: 0.6 }}
               className="mb-20"
             >
-              <h2 className="text-4xl md:text-6xl font-bold tracking-tighter mb-6">Our Campaign Process</h2>
+              <h2 className="text-4xl md:text-6xl font-bold tracking-tighter mb-6">Installed in 14–30 Days</h2>
               <p className="text-xl text-background/70 max-w-2xl">
-                A rigorous, data-informed methodology that removes guesswork from growth.
+                Zero courses or theoretical coaching. We embed with your team and build the complete 5-layer acquisition architecture.
               </p>
             </motion.div>
 
@@ -292,9 +292,9 @@ const HomePage = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <h2 className="text-5xl md:text-7xl font-bold tracking-tighter mb-8">Let's talk growth.</h2>
+            <h2 className="text-5xl md:text-7xl font-bold tracking-tighter mb-8">Let's scale your pipeline.</h2>
             <p className="text-xl text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-12">
-              Tell us about your current marketing challenges and revenue goals. We'll schedule a consultation to discuss your growth potential.
+              Built for high-ticket B2B offers (≥ ₹50K / $2.5K), SaaS, and e-commerce brands. Book a 20-minute strategy call to install The Ovyro Method™.
             </p>
             <Button
               asChild

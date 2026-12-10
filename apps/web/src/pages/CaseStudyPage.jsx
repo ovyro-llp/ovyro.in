@@ -22,7 +22,7 @@ const CaseStudyPage = () => {
     return (
       <div className="min-h-screen bg-background flex flex-col items-center justify-center">
         <Helmet>
-          <title>Case Study Not Found - Meridian</title>
+          <title>Case Study Not Found - Ovyro</title>
         </Helmet>
         <h1 className="text-4xl font-bold mb-4">Case Study Not Found</h1>
         <p className="text-muted-foreground mb-8">The requested campaign could not be located.</p>
@@ -40,7 +40,7 @@ const CaseStudyPage = () => {
   return (
     <>
       <Helmet>
-        <title>{`${caseStudy.title} - Case Study | Meridian`}</title>
+        <title>{`${caseStudy.title} - Case Study | Ovyro`}</title>
         <meta name="description" content={caseStudy.overview.substring(0, 150) + '...'} />
       </Helmet>
 

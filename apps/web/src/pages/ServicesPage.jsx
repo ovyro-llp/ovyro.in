@@ -39,79 +39,79 @@ const ServicesPage = () => {
     {
       id: 'seo-service',
       icon: Compass,
-      title: 'SEO',
-      description: 'Increase organic visibility and drive qualified traffic. We deploy technical, on-page, and off-page strategies that outrank your competitors and capture high-intent searchers.',
+      title: 'YouTube Binge Engine™',
+      description: 'Turn cold B2B, SaaS, and high-ticket buyers into 7-hour believers. We map high-intent topics, write screen-share scripts, and build an owned trust moat with $0.00 algorithmic retargeting.',
       image: 'https://images.unsplash.com/photo-1697893156187-8598ba865712',
       features: [
-        'Comprehensive technical audits',
-        'Keyword & competitor research',
-        'On-page content optimization',
-        'High-authority link building'
+        '10 high-intent niche topic roadmaps',
+        'Screen-share video script frameworks',
+        'High-CTR thumbnail & title concepts',
+        'Zero-cost YouTube suggested retargeting'
       ]
     },
     {
       id: 'ppc-advertising-service',
       icon: Palette,
-      title: 'PPC Management',
-      description: 'Maximize ROI with targeted paid advertising. We design, launch, and ruthlessly optimize paid search and display campaigns to lower your customer acquisition cost.',
+      title: 'Revenue-Gated Funnels & VSLs',
+      description: 'Replace leaky 1-hour cold funnels with minimalist, Notion-style landing pages, tracked VSLs, and multi-step revenue hard-gates that filter out unqualified leads.',
       image: 'https://images.unsplash.com/photo-1697893156187-8598ba865712',
       features: [
-        'Google Ads & Bing Ads',
-        'Retargeting campaigns',
-        'A/B testing ad creatives',
-        'Conversion rate optimization'
+        'Minimalist landing page & tracked VSL',
+        'Multi-step revenue hard-gate qualifier',
+        'Round-robin closer calendar routing',
+        'Unqualified branch downsell flows'
       ]
     },
     {
       id: 'social-media-marketing-service',
       icon: Megaphone,
-      title: 'Social Media Marketing',
-      description: 'Build engaged communities and drive conversions. We craft paid and organic social strategies that stop the scroll and turn followers into loyal customers.',
+      title: 'High-Intent Paid Traffic & Search',
+      description: 'Capture bottom-of-funnel demand across YouTube In-Feed, Google Search, Meta, and LinkedIn—feeding qualified B2B, SaaS, and hybrid e-commerce buyers straight into your trust loop.',
       image: 'https://images.unsplash.com/photo-1697893156187-8598ba865712',
       features: [
-        'Paid social (Meta, LinkedIn, TikTok)',
-        'Audience targeting & segmentation',
-        'Creative content production',
-        'Community management'
+        'YouTube Discovery & Google Search Intent',
+        'Meta & LinkedIn high-ticket acquisition',
+        'Paid lead magnets & tripwire offers',
+        'Platform-ban-immune owned audience growth'
       ]
     },
     {
       id: 'content-marketing-service',
       icon: Code,
-      title: 'Content Marketing',
-      description: 'Create valuable content that attracts and converts. From long-form blogs to engaging video scripts, we build content engines that establish your brand authority.',
+      title: 'Transfer-of-Trust & Show-Up Fortress',
+      description: 'Eliminate closer burnout and 50%+ no-show rates. Prospects receive founder pre-call briefings, Transfer-of-Trust videos, and omnichannel reminders so they arrive ready to buy.',
       image: 'https://images.unsplash.com/photo-1697893156187-8598ba865712',
       features: [
-        'Content strategy & calendars',
-        'SEO-optimized blog writing',
-        'Whitepapers & lead magnets',
-        'Video & multimedia content'
+        'Founder Transfer-of-Trust video scripts',
+        'WhatsApp & SMS reminders (24h, 2h, 15m)',
+        '15-min speed-to-lead setter triage',
+        '20-min pre-sold order-confirmation calls'
       ]
     },
     {
       id: 'email-marketing-automation-service',
       icon: TrendingUp,
-      title: 'Email Marketing',
-      description: 'Nurture leads and drive repeat business. We design automated email sequences and broadcast campaigns that deliver personalized messaging at scale.',
+      title: 'Tripwire & Hybrid B2B Ascension',
+      description: 'For e-commerce, SaaS, and education brands: recapture 30–50% of ad spend upfront with order-bump tripwires and ascend buyers into high-ticket B2B or wholesale retainers.',
       image: 'https://images.unsplash.com/photo-1697893156187-8598ba865712',
       features: [
-        'Lifecycle drip campaigns',
-        'List segmentation & hygiene',
-        'Newsletter copywriting',
-        'Cart abandonment flows'
+        'Order-bump & double-bump tripwire flows',
+        'Hybrid B2B + B2C wholesale pipelines',
+        'Automated lifecycle & binge sequences',
+        'Backend setter call ascension'
       ]
     },
     {
       id: 'analytics-reporting-service',
       icon: BarChart3,
-      title: 'Analytics & Reporting',
-      description: 'Data-driven insights for continuous improvement. We configure advanced tracking so you have crystal clear visibility into exactly what is driving your revenue.',
+      title: 'CAPI Tracking & Client Conveyor™',
+      description: 'Full-stack attribution and automated delivery ops. We wire up server-side CAPI/GA4 tracking alongside your Slack onboarding, kickoff SOPs, and KPI dashboards.',
       image: 'https://images.unsplash.com/photo-1697893156187-8598ba865712',
       features: [
-        'GA4 & Tag Manager setup',
-        'Custom Looker Studio dashboards',
-        'Funnel drop-off analysis',
-        'Attribution modeling'
+        'Meta CAPI, Google Ads & GA4 server tracking',
+        'Dedicated Slack onboarding architecture',
+        'Automated kickoff forms & intake SOPs',
+        'Real-time ROAS & close-rate dashboards'
       ]
     }
   ];
@@ -119,8 +119,8 @@ const ServicesPage = () => {
   return (
     <>
       <Helmet>
-        <title>Services - Meridian Marketing</title>
-        <meta name="description" content="From SEO and PPC to content and analytics, we offer comprehensive digital marketing services to help you scale your revenue." />
+        <title>Services - Ovyro</title>
+        <meta name="description" content="The Ovyro Method™: done-for-you client acquisition infrastructure for high-ticket B2B offers, SaaS, and e-commerce brands." />
       </Helmet>
 
       <div className="min-h-screen bg-background text-foreground">

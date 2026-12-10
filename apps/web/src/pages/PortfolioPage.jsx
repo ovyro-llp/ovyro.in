@@ -59,7 +59,7 @@ const PortfolioPage = () => {
   return (
     <>
       <Helmet>
-        <title>Case Studies - Meridian Marketing</title>
+        <title>Case Studies - Ovyro</title>
         <meta name="description" content="Explore our marketing case studies and see how we've helped companies scale their revenue and dominate their markets." />
       </Helmet>
 
