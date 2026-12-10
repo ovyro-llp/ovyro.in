@@ -130,7 +130,7 @@ const WhatDoWeMeanPage = () => {
             duration: 0.6,
             ease: 'easeOut'
           }} className="mt-8 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              Small experiences given to your B2B, SaaS, and high-ticket prospects that satisfy the Google 7-11-4 Rule. These deep breakdowns prove your execution before the 20-minute order call—eliminating cold pitching and driving 40–60%+ close rates.
+              Small experiences given to your B2B, SaaS, and high-ticket prospects that satisfy the Google 7-11-4 Rule. These deep breakdowns prove your execution before the 20-minute order call, eliminating cold pitching and driving 40–60%+ close rates.
             </motion.p>
 
             <motion.p initial={{

@@ -57,7 +57,7 @@ const HomePage = () => {
     {
       step: '03',
       title: 'YouTube Binge Engine™',
-      description: 'We map 10 high-intent topic roadmaps, screen-share scripts, and Transfer-of-Trust videos—requiring under 2 hours/week of filming.'
+      description: 'We map 10 high-intent topic roadmaps, screen-share scripts, and Transfer-of-Trust videos, requiring under 2 hours/week of filming.'
     },
     {
       step: '04',
@@ -81,7 +81,7 @@ const HomePage = () => {
     <>
       <Helmet>
         <title>Ovyro - Pre-Sold Client Acquisition for High-Ticket B2B, SaaS & E-commerce</title>
-        <meta name="description" content="We install The Ovyro Method™—a full-stack acquisition system built on the Google 7-11-4 Rule and an owned YouTube trust engine for high-ticket B2B, SaaS, and e-commerce." />
+        <meta name="description" content="We install The Ovyro Method™: a full-stack acquisition system built on the Google 7-11-4 Rule and an owned YouTube trust engine for high-ticket B2B, SaaS, and e-commerce." />
       </Helmet>
 
       <div className="min-h-screen bg-background text-foreground selection:bg-primary selection:text-primary-foreground">
@@ -116,7 +116,7 @@ const HomePage = () => {
               
               <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mt-20 border-t border-border pt-12">
                 <p className="text-xl md:text-2xl text-muted-foreground leading-relaxed">
-                  We install The Ovyro Method™—replacing cold pitches with the Google 7-11-4 Rule and an owned YouTube trust engine so prospects arrive on 20-minute calls pre-sold and ready to buy.
+                  We install The Ovyro Method™, replacing cold pitches with the Google 7-11-4 Rule and an owned YouTube trust engine so prospects arrive on 20-minute calls pre-sold and ready to buy.
                 </p>
                 <div className="flex flex-col items-start md:items-end justify-center">
                   <Button
@@ -193,7 +193,7 @@ const HomePage = () => {
                 The Ovyro Method™
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Done-for-you client acquisition infrastructure built for high-ticket B2B offers, SaaS, and e-commerce brands—installed in 14–30 days.
+                Done-for-you client acquisition infrastructure built for high-ticket B2B offers, SaaS, and e-commerce brands, installed in 14–30 days.
               </p>
             </motion.div>
 

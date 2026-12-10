@@ -71,7 +71,7 @@ const AboutPage = () => {
             <div className="grid grid-cols-1 md:grid-cols-12 gap-12 mt-20 border-t border-border pt-12">
               <div className="md:col-span-8 md:col-start-5">
                 <p className="text-xl md:text-3xl text-muted-foreground leading-relaxed font-light">
-                  Ovyro was founded with a single purpose: to replace broken 1-hour cold funnels with pre-sold client acquisition. We embed with high-ticket B2B, SaaS, and e-commerce teams to install The Ovyro Method™—driving qualified pipeline and 40–60%+ close rates.
+                  Ovyro was founded with a single purpose: to replace broken 1-hour cold funnels with pre-sold client acquisition. We embed with high-ticket B2B, SaaS, and e-commerce teams to install The Ovyro Method™, driving qualified pipeline and 40–60%+ close rates.
                 </p>
               </div>
             </div>

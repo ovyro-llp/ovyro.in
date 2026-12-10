@@ -66,7 +66,7 @@ const ServicesPage = () => {
       id: 'social-media-marketing-service',
       icon: Megaphone,
       title: 'High-Intent Paid Traffic & Search',
-      description: 'Capture bottom-of-funnel demand across YouTube In-Feed, Google Search, Meta, and LinkedIn—feeding qualified B2B, SaaS, and hybrid e-commerce buyers straight into your trust loop.',
+      description: 'Capture bottom-of-funnel demand across YouTube In-Feed, Google Search, Meta, and LinkedIn, feeding qualified B2B, SaaS, and hybrid e-commerce buyers straight into your trust loop.',
       image: 'https://images.unsplash.com/photo-1697893156187-8598ba865712',
       features: [
         'YouTube Discovery & Google Search Intent',
